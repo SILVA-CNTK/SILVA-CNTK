@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💖 SILVA - CINTA PINKKU 💖</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Satisfy&family=Poppins:wght@300;400;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(-60deg, 
+                #ff69b4 0%, #ff1493 15%, 
+                #ff69b4 30%, #ffc0cb 45%, 
+                #ffb6c1 60%, #ff69b4 75%, 
+                #ff1493 100%);
+            background-size: 500% 500%;
+            animation: pinkGradient 15s ease infinite;
+            font-family: 'Poppins', sans-serif;
+            height: 100vh;
+            overflow: hidden;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        @keyframes pinkGradient {
+            0% { background-position: 0% 50%; }
+            25% { background-position: 100% 50%; }
+            50% { background-position: 100% 100%; }
+            75% { background-position: 0% 100%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Pink Hearts Rain */
+        .pink-hearts {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        .pink-heart {
+            position: absolute;
+            color: #ff1493;
+            font-size: clamp(18px, 3vw, 28px);
+            animation: pinkFloat 8s infinite linear;
+            text-shadow: 0 0 20px #ff69b4;
+        }
+
+        @keyframes pinkFloat {
+            0% {
+                transform: translateY(100vh) rotate(0deg) scale(0.3);
+                opacity: 0;
+            }
+            10% {
+                transform: translateY(90vh) rotate(90deg) scale(1);
+                opacity: 1;
+            }
+            80% {
+                transform: translateY(-20vh) rotate(720deg) scale(1.2);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-40vh) rotate(900deg) scale(0.5);
+                opacity: 0;
+            }
+        }
+
+        /* Main Container - Pink Glass */
+        .silva-container {
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            padding: 60px 50px;
+            border-radius: 40px;
+            box-shadow: 
+                0 25px 60px rgba(255, 20, 147, 0.4),
+                inset 0 1px 0 rgba(255, 255, 255, 0.3);
+            max-width: 750px;
+            text-align: center;
+            animation: pinkFloatContainer 7s ease-in-out infinite;
+            border: 2px solid rgba(255, 105, 180, 0.6);
+            position: relative;
+            z-index: 20;
+        }
+
+        @keyframes pinkFloatContainer {
+            0%, 100% { 
+                transform: translateY(0px) rotateX(0deg); 
+                box-shadow: 0 25px 60px rgba(255, 20, 147, 0.4);
+            }
+            50% { 
+                transform: translateY(-25px) rotateX(2deg); 
+                box-shadow: 0 40px 100px rgba(255, 20, 147, 0.6);
+            }
+        }
+
+        /* Nama SILVA - Pink Glow */
+        .silva-name {
+            font-family: 'Satisfy', cursive;
+            font-size: clamp(3.5rem, 8vw, 6rem);
+            font-weight: 900;
+            background: linear-gradient(135deg, 
+                #ff1493 0%, #ff69b4 25%, 
+                #ffb6c1 50%, #ff69b4 75%, 
+                #ff1493 100%);
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 25px;
+            text-shadow: 
+                0 0 30px #ff1493,
+                0 0 60px #ff69b4;
+            animation: silvaGlow 4s ease-in-out infinite;
+            letter-spacing: 8px;
+        }
+
+        @keyframes silvaGlow {
+            0%, 100% { 
+                filter: drop-shadow(0 0 30px #ff1493) drop-shadow(0 0 60px #ff69b4);
+                transform: scale(1);
+            }
+            50% { 
+                filter: drop-shadow(0 0 50px #ffb6c1) drop-shadow(0 0 100px #ff1493);
+                transform: scale(1.08);
+            }
+        }
+
+        /* Love Title */
+        .pink-love-title {
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            background: linear-gradient(45deg, #ff1493, #ff69b4, #ffb6c1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 800;
+            margin-bottom: 35px;
+            animation: pinkHeartbeat 1.6s infinite;
+            text-shadow: 0 0 25px rgba(255, 20, 147, 0.8);
+            letter-spacing: 3px;
+        }
+
+        @keyframes pinkHeartbeat {
+            0%, 100% { transform: scale(1); }
+            15% { transform: scale(1.12); }
+            30% { transform: scale(1); }
+            45% { transform: scale(1.12); }
+            70% { transform: scale(1); }
+        }
+
+        /* Pesan Cinta Pink */
+        .pink-love-message {
+            font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+            color: #4a1a3a;
+            line-height: 1.95;
+            font-weight: 400;
+            margin-bottom: 40px;
+            animation: pinkFadeInUp 2.5s ease-out 0.8s both;
+            text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.5);
+        }
+
+        @keyframes pinkFadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(60px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .pink-highlight {
+            background: linear-gradient(135deg, #ff1493, #ff69b4, #ffb6c1, #ff1493);
+            background-size: 400% 400%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 800;
+            animation: pinkShimmer 3s ease infinite;
+            text-shadow: 0 0 20px rgba(255, 20, 147, 0.6);
+        }
+
+        @keyframes pinkShimmer {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Pink Buttons */
+        .pink-love-btn {
+            background: linear-gradient(135deg, #ff1493, #ff69b4, #ffb6c1);
+            background-size: 300% 300%;
+            color: white;
+            border: none;
+            padding: 20px 45px;
+            font-size: 1.2rem;
+            font-weight: 800;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 
+                0 12px 35px rgba(255, 20, 147, 0.5),
+                inset 0 1px 0 rgba(255, 255, 255, 0.3);
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin: 15px;
+            position: relative;
+            overflow: hidden;
+            animation: pinkButtonGlow 3s ease infinite;
+        }
+
+        @keyframes pinkButtonGlow {
+            0%, 100% { box-shadow: 0 12px 35px rgba(255, 20, 147, 0.5); }
+            50% { box-shadow: 0 20px 60px rgba(255, 105, 180, 0.8); }
+        }
+
+        .pink-love-btn:hover {
+            transform: translateY(-8px) scale(1.08);
+            box-shadow: 0 25px 70px rgba(255, 20, 147, 0.8);
+            background-position: 100% 50%;
+        }
+
+        .pink-love-btn:active {
+            transform: scale(0.96);
+        }
+
+        /* Responsif */
+        @media (max-width: 768px) {
+            .silva-container { padding: 40px 30px; margin: 20px; }
+            .pink-love-message { font-size: 1.1rem; line-height: 1.8; }
+            .pink-love-btn { padding: 16px 35px; font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Pink Hearts Rain -->
+    <div class="pink-hearts" id="pinkHearts"></div>
+
+    <!-- Silva Pink Container -->
+    <div class="silva-container">
+        <h1 class="silva-name">Silva</h1>
+        <div class="pink-love-title">My Pink Forever Love 💖</div>
+        
+        <div class="pink-love-message">
+            Silva cinta hatiku,<br><br>
+            
+            Pink adalah warnamu, pink adalah duniamu, dan pink adalah <span class="pink-highlight">cintaku</span> 
+            padamu yang tak pernah pudar. Sejak hari pertama kita bertemu, hatiku telah 
+            diwarnai pink abadi oleh senyummu yang manis dan tatapanmu yang penuh kasih.<br><br>
+            
+            Kau adalah <span class="pink-highlight">putri pink</span> dalam dongeng cintaku, 
+            bunga mawar yang mekar di taman hatiku. Setiap detik bersamamu adalah 
+            pesta pink yang tak terlupakan, setiap pelukmu adalah pelangi pink 
+            yang menghias langit jiwaku.<br><br>
+            
+            Aku berjanji akan selalu menjadi pelindungmu, pendampingmu, dan 
+            <span class="pink-highlight">kekasih pink</span> yang setia selamanya. 
+            Bersamamu, setiap hari adalah hari Valentine, setiap malam adalah 
+            mimpi pink yang indah.<br><br>
+            
+            Silva, kau adalah <span class="pink-highlight">pinkku</span>, 
+            satu-satunya warna yang membuat dunia ini sempurna. 
+            Aku mencintaimu dengan segenap hati, selamanya dan tak bersyarat.<br><br>
+            
+            <strong>Forever Yours in Pink,</strong><br>
+            <span class="pink-highlight">[Nama Kamu]</span> 💕
+        </div>
+
+        <div style="margin-top: 30px;">
+            <button class="pink-love-btn" onclick="pinkLoveExplosion()">
+                💖 Ledakan Cinta Pink 💖
+            </button>
+            <button class="pink-love-btn" onclick="pinkMusicMagic()" style="background: linear-gradient(135deg, #ffb6c1, #ff69b4, #ff1493);">
+                🎵 Pink Love Song 🎵
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // Pink Hearts Rain Generator
+        function createPinkHearts() {
+            const heartsContainer = document.getElementById('pinkHearts');
+            const pinkHearts = ['💖', '💕', '💗', '💓', '💞', '💝', '🌸', '🌺', '✨'];
+            
+            setInterval(() => {
+                const heart = document.createElement('div');
+                heart.className = 'pink-heart';
+                heart.innerHTML = pinkHearts[Math.floor(Math.random() * pinkHearts.length)];
+                heart.style.left = Math.random() * 100 + 'vw';
+                heart.style.animationDuration = (Math.random() * 3 + 5) + 's';
+                heart.style.animationDelay = Math.random() * 2 + 's';
+                heartsContainer.appendChild(heart);
+                setTimeout(() => heart.remove(), 9000);
+            }, 300);
+        }
+
+        // Pink Ripple Effect
+        function createPinkRipple(e) {
+            const button = e.currentTarget;
+            const rect = button.getBoundingClientRect();
+            const size = Math.max(rect.width, rect.height);
+            const x = e.clientX - rect.left - size / 2;
+            const y = e.clientY - rect.top - size / 2;
+            
+            const ripple = document.createElement('span');
+            ripple.style.cssText = `
+                position: absolute; border-radius: 50%; 
+                background: rgba(255, 255, 255, 0.8);
+                width: ${size}px; height: ${size}px;
+                left: ${x}px; top: ${y}px;
+                transform: scale(0); animation: pinkRipple 0.7s linear;
+            `;
+            button.appendChild(ripple);
+            setTimeout(() => ripple.remove(), 700);
+        }
+
+        // Pink Love Explosion
+        function pinkLoveExplosion() {
+            const pinkHearts = ['💖', '💕', '💗', '💓', '🌸', '🌺'];
+            for(let i = 0; i < 50; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.innerHTML = pinkHearts[Math.floor(Math.random() * 6)];
+                    heart.style.cssText = `
+                        position: fixed; left: 50%; top: 50%;
+                        font-size: ${25 + Math.random() * 25}px;
+                        pointer-events: none; z-index: 999;
+                        transform: translate(-50%, -50%);
+                        animation: pinkExplosion 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+                    `;
+                    document.body.appendChild(heart);
+                    setTimeout(() => heart.remove(), 1200);
+                }, i * 40);
+            }
+            
+            setTimeout(() => {
+                alert('💖💖💖 SILVA AKU CINTA KAMU BANGET 💖💖💖\n\nPink Forever! 🌸✨');
+            }, 1000);
+        }
+
+        // Pink Music Magic
+        function pinkMusicMagic() {
+            for(let i = 0; i < 80; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.innerHTML = ['💖', '🌸', '✨', '💕'][Math.floor(Math.random() * 4)];
+                    heart.style.cssText = `
+                        position: fixed; left: ${Math.random() * 100}vw; top: 100vh;
+                        font-size: ${15 + Math.random() * 30}px; pointer-events: none; z-index: 999;
+                        animation: pinkMusicRain 3s linear forwards;
+                    `;
+                    document.body.appendChild(heart);
+                    setTimeout(() => heart.remove(), 3000);
+                }, i * 25);
+            }
+            
+            setTimeout(() => {
+                alert('🎵 "You make my world pink, Silva..." 🎵\n\nCinta pink kita selamanya! 💕');
+            }, 1200);
+        }
+
+        // Add CSS animations
+        const pinkStyle = document.createElement('style');
+        pinkStyle.textContent = `
+            @keyframes pinkRipple {
+                to { transform: scale(4); opacity: 0; }
+            }
+            @keyframes pinkExplosion {
+                0% { transform: translate(-50%, -50%) scale(0) rotate(0deg); opacity: 1; }
+                40% { transform: translate(-50%, -50%) scale(1.4) rotate(180deg); opacity: 1; }
+                100% { transform: translate(-50%, -50%) scale(0) rotate(720deg); opacity: 0; }
+            }
+            @keyframes pinkMusicRain {
+                0% { transform: translateY(0) scale(1); opacity: 1; }
+                100% { transform: translateY(-120vh) scale(0.5); opacity: 0; }
+            }
+        `;
+        document.head.appendChild(pinkStyle);
+
+        // Mouse Trail Pink Hearts
+        document.addEventListener('mousemove', (e) => {
+            if(Math.random() > 0.7) {
+                const heart = document.createElement('div');
+                heart.innerHTML = ['💖', '💕', '🌸'][Math.floor(Math.random() * 3)];
+                heart.style.cssText = `
+                    position: fixed; left: ${e.clientX}px; top: ${e.clientY}px;
+                    font-size: 18px; pointer-events: none; z-index: 100;
+                    transform: translate(-50%, -50%);
+                    animation: pinkMouseHeart 1s ease-out forwards;
+                `;
+                document.body.appendChild(heart);
+                setTimeout(() => heart.remove(), 1000);
+            }
+        });
+
+        // Event Listeners
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('.pink-love-btn').forEach(btn => {
+                btn.addEventListener('click', createPinkRipple);
+            });
+            createPinkHearts();
+        });
+    </
